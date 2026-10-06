@@ -1,0 +1,4 @@
+_base_: full.yml
+criterion:
+  ptc_quality: false
+output_dir: outputs/ptc_matching_only

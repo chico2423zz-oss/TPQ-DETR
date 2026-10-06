@@ -1,0 +1,4 @@
+_base_: base.yml
+criterion:
+  classification: mal
+output_dir: outputs/mal_only

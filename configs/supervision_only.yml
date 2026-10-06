@@ -1,0 +1,4 @@
+_base_: base.yml
+model:
+  supervision_only: true
+output_dir: outputs/supervision_only

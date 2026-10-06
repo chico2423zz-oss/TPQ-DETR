@@ -1,0 +1,8 @@
+_base_: base.yml
+model:
+  use_tbs: true
+  use_wqc: true
+criterion:
+  classification: mal
+  use_ptc: true
+output_dir: outputs/full

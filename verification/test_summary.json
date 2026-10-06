@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "tests": 78,
+  "elapsed_seconds": 2.349,
+  "python": "3.10.0 | packaged by conda-forge | (default, Nov 10 2021, 13:20:59) [MSC v.1916 64 bit (AMD64)]",
+  "packages": {
+    "torch": "2.7.0+cu128",
+    "torchvision": "0.22.0+cu128",
+    "numpy": "1.26.4",
+    "scipy": "1.13.0",
+    "Pillow": "10.4.0",
+    "PyYAML": "6.0.1",
+    "pycocotools": "2.0.7",
+    "faster-coco-eval": "1.8.0",
+    "tensorboard": "2.21.0",
+    "packaging": "26.0"
+  },
+  "research_accuracy_evidence": false
+}

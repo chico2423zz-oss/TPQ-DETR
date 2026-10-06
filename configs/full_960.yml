@@ -1,0 +1,6 @@
+_base_: full.yml
+data:
+  image_size: 960
+training:
+  batch_size: 2
+output_dir: outputs/full_960

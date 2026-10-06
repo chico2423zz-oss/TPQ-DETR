@@ -1,0 +1,5 @@
+_base_: base.yml
+model:
+  use_tbs: true
+  use_wqc: true
+output_dir: outputs/tbs_wqc

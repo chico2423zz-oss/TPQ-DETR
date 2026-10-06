@@ -1,0 +1,246 @@
+{
+  "checkpoint": "weights/rtdetrv2_r18vd_120e_coco_rerun_48.1.pth",
+  "checkpoint_size_bytes": 81198974,
+  "models": {
+    "baseline": {
+      "path": "weights/rtdetrv2_r18vd_120e_coco_rerun_48.1.pth",
+      "loaded_tensors": 527,
+      "loaded_fraction": 0.9999234148959718,
+      "missing_keys": [
+        "decoder.denoising_class_embed.weight",
+        "decoder.enc_score_head.weight",
+        "decoder.enc_score_head.bias",
+        "decoder.dec_score_head.0.weight",
+        "decoder.dec_score_head.0.bias",
+        "decoder.dec_score_head.1.weight",
+        "decoder.dec_score_head.1.bias",
+        "decoder.dec_score_head.2.weight",
+        "decoder.dec_score_head.2.bias"
+      ],
+      "unexpected_keys": [
+        "decoder.anchors",
+        "decoder.valid_mask"
+      ],
+      "skipped_shapes": {
+        "decoder.denoising_class_embed.weight": {
+          "checkpoint": [
+            81,
+            256
+          ],
+          "model": [
+            2,
+            256
+          ]
+        },
+        "decoder.enc_score_head.weight": {
+          "checkpoint": [
+            80,
+            256
+          ],
+          "model": [
+            1,
+            256
+          ]
+        },
+        "decoder.enc_score_head.bias": {
+          "checkpoint": [
+            80
+          ],
+          "model": [
+            1
+          ]
+        },
+        "decoder.dec_score_head.0.weight": {
+          "checkpoint": [
+            80,
+            256
+          ],
+          "model": [
+            1,
+            256
+          ]
+        },
+        "decoder.dec_score_head.0.bias": {
+          "checkpoint": [
+            80
+          ],
+          "model": [
+            1
+          ]
+        },
+        "decoder.dec_score_head.1.weight": {
+          "checkpoint": [
+            80,
+            256
+          ],
+          "model": [
+            1,
+            256
+          ]
+        },
+        "decoder.dec_score_head.1.bias": {
+          "checkpoint": [
+            80
+          ],
+          "model": [
+            1
+          ]
+        },
+        "decoder.dec_score_head.2.weight": {
+          "checkpoint": [
+            80,
+            256
+          ],
+          "model": [
+            1,
+            256
+          ]
+        },
+        "decoder.dec_score_head.2.bias": {
+          "checkpoint": [
+            80
+          ],
+          "model": [
+            1
+          ]
+        }
+      },
+      "only_classification_shape_skips": true,
+      "only_classification_or_tbs_missing": true,
+      "parameter_count": 20083028,
+      "status": "passed",
+      "only_expected_dynamic_buffers_unexpected": true
+    },
+    "full": {
+      "path": "weights/rtdetrv2_r18vd_120e_coco_rerun_48.1.pth",
+      "loaded_tensors": 527,
+      "loaded_fraction": 0.9979305165355684,
+      "missing_keys": [
+        "decoder.denoising_class_embed.weight",
+        "decoder.enc_score_head.weight",
+        "decoder.enc_score_head.bias",
+        "decoder.dec_score_head.0.weight",
+        "decoder.dec_score_head.0.bias",
+        "decoder.dec_score_head.1.weight",
+        "decoder.dec_score_head.1.bias",
+        "decoder.dec_score_head.2.weight",
+        "decoder.dec_score_head.2.bias",
+        "tbs.alpha_logit",
+        "tbs.beta_logit",
+        "tbs.eta_logit",
+        "tbs.gaussian_kernel",
+        "tbs.project_c2.weight",
+        "tbs.project_c2.bias",
+        "tbs.project_c3.weight",
+        "tbs.project_c3.bias",
+        "tbs.prior_head.0.weight",
+        "tbs.prior_head.1.weight",
+        "tbs.prior_head.1.bias",
+        "tbs.prior_head.3.weight",
+        "tbs.prior_head.3.bias",
+        "tbs.downsample.0.weight",
+        "tbs.downsample.1.weight",
+        "tbs.downsample.1.bias"
+      ],
+      "unexpected_keys": [
+        "decoder.anchors",
+        "decoder.valid_mask"
+      ],
+      "skipped_shapes": {
+        "decoder.denoising_class_embed.weight": {
+          "checkpoint": [
+            81,
+            256
+          ],
+          "model": [
+            2,
+            256
+          ]
+        },
+        "decoder.enc_score_head.weight": {
+          "checkpoint": [
+            80,
+            256
+          ],
+          "model": [
+            1,
+            256
+          ]
+        },
+        "decoder.enc_score_head.bias": {
+          "checkpoint": [
+            80
+          ],
+          "model": [
+            1
+          ]
+        },
+        "decoder.dec_score_head.0.weight": {
+          "checkpoint": [
+            80,
+            256
+          ],
+          "model": [
+            1,
+            256
+          ]
+        },
+        "decoder.dec_score_head.0.bias": {
+          "checkpoint": [
+            80
+          ],
+          "model": [
+            1
+          ]
+        },
+        "decoder.dec_score_head.1.weight": {
+          "checkpoint": [
+            80,
+            256
+          ],
+          "model": [
+            1,
+            256
+          ]
+        },
+        "decoder.dec_score_head.1.bias": {
+          "checkpoint": [
+            80
+          ],
+          "model": [
+            1
+          ]
+        },
+        "decoder.dec_score_head.2.weight": {
+          "checkpoint": [
+            80,
+            256
+          ],
+          "model": [
+            1,
+            256
+          ]
+        },
+        "decoder.dec_score_head.2.bias": {
+          "checkpoint": [
+            80
+          ],
+          "model": [
+            1
+          ]
+        }
+      },
+      "only_classification_shape_skips": true,
+      "only_classification_or_tbs_missing": true,
+      "parameter_count": 20123160,
+      "status": "passed",
+      "only_expected_dynamic_buffers_unexpected": true
+    }
+  },
+  "status": "passed",
+  "notes": [
+    "Classification heads and denoising embedding are intentionally reinitialized from 80 COCO classes to one UAV class.",
+    "decoder.anchors and decoder.valid_mask are resolution-specific buffers regenerated dynamically by this implementation.",
+    "TBS is newly initialized. No UAV training or accuracy verification was performed."
+  ]
+}

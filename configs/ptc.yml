@@ -1,0 +1,5 @@
+_base_: base.yml
+criterion:
+  classification: mal
+  use_ptc: true
+output_dir: outputs/ptc

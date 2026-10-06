@@ -1,0 +1,12 @@
+# Install the official CUDA-enabled PyTorch build separately, then this file.
+# Local verified stack: torch 2.7.0+cu128 / torchvision 0.22.0+cu128, Python 3.10.
+torch>=2.7,<2.11
+torchvision>=0.22,<0.26
+numpy>=1.26,<3
+scipy>=1.11,<2
+Pillow>=10,<13
+PyYAML>=6,<7
+pycocotools>=2.0.7,<3
+faster-coco-eval>=1.6.6,<2
+tensorboard>=2.17,<3
+packaging>=23

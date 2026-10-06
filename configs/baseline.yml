@@ -1,0 +1,3 @@
+_base_: base.yml
+# Original RT-DETRv2-S architecture and official VFL criterion.
+output_dir: outputs/baseline

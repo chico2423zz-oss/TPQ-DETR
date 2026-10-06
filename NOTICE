@@ -1,0 +1,16 @@
+TPQ-DETR research implementation
+
+The unmodified upstream files in upstream/RT-DETR are from:
+  https://github.com/lyuwenyu/RT-DETR
+  commit 29320b6fd828f8e0987a71426cf2d961b09dfed7
+  Copyright(c) lyuwenyu and contributors.
+  Licensed under the Apache License, Version 2.0.
+
+The extensions in tpq/, project entrypoints, configurations and tests implement
+the local TPQ-DETR manuscript. They are provided under the same Apache-2.0
+license. New implementation choices and experimental limitations are documented
+in README.md. No accuracy improvement or novelty claim has been validated by
+this code delivery.
+
+See UPSTREAM.json for the downloaded source archive checksum. Public COCO
+initialization weights, if downloaded, retain their upstream provenance.

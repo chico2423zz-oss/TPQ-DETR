@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "test_type": "synthetic pipeline smoke test",
+  "research_accuracy_evidence": false,
+  "training_steps": 2,
+  "optimizer_updates": 2,
+  "images": 4,
+  "negative_frames": 1,
+  "input_size": 192,
+  "device": "cuda",
+  "torch": "2.7.0+cu128",
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "checks": [
+    "forward",
+    "weighted loss",
+    "backward",
+    "optimizer",
+    "EMA",
+    "weights_only checkpoint reload",
+    "completed-schedule resume load",
+    "COCO AP",
+    "P/R/F1",
+    "prediction export",
+    "single-image inference export"
+  ],
+  "elapsed_seconds": 16.984,
+  "completed_at_utc": "2026-10-06T08:16:29.656063+00:00"
+}

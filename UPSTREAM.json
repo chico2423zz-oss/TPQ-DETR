@@ -1,0 +1,8 @@
+{
+  "repository": "https://github.com/lyuwenyu/RT-DETR",
+  "commit": "29320b6fd828f8e0987a71426cf2d961b09dfed7",
+  "archive_sha256": "5b4a2726bb4a8dd992d69b5df0b5f9a414a14632933e809026aebe2df3b1afd2",
+  "subdirectory": "rtdetrv2_pytorch",
+  "license": "Apache-2.0",
+  "note": "Official files are retained unmodified; TPQ extensions live in tpq/."
+}

@@ -1,0 +1,4 @@
+_base_: base.yml
+model:
+  use_tbs: true
+output_dir: outputs/tbs

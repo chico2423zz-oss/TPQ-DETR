@@ -1,0 +1,56 @@
+# Starter settings, not experimentally validated best hyperparameters.
+model:
+  use_tbs: false
+  use_wqc: false
+  supervision_only: false
+  num_classes: 1
+  num_queries: 300
+  hidden_dim: 256
+  num_decoder_layers: 3
+  num_denoising: 100
+  dim_feedforward: 1024
+  tbs_hidden_dim: 64
+  wqc_rescue_slots: 60
+  wqc_threshold: 0.5
+  alpha_init: 0.001
+  beta_init: 0.001
+  eta_init: 0.001
+criterion:
+  num_classes: 1
+  classification: vfl
+  use_ptc: false
+  ptc_matching: true
+  ptc_quality: true
+  delta_pixels: 1.0
+  rho_max: 0.5
+  tiny_size: 16.0
+  decay_end: 0.8
+  lambda_tol: 1.0
+  gamma: 2.0
+  heatmap_weight: 1.0
+data:
+  image_size: 640
+  train_images: data/UAV/train/images
+  train_annotations: data/UAV/annotations/train.json
+  val_images: data/UAV/val/images
+  val_annotations: data/UAV/annotations/val.json
+  hflip_prob: 0.5
+  color_jitter: 0.2
+training:
+  epochs: 120
+  batch_size: 4
+  lr: 0.0001
+  backbone_lr: 0.0001
+  weight_decay: 0.0001
+  workers: 0
+  amp: true
+  amp_init_scale: 1024
+  clip_max_norm: 0.1
+  warmup_epochs: 1
+  seed: 0
+  ema_decay: 0.9999
+evaluation:
+  max_detections: 100
+  confidence_threshold: 0.25
+  iou_threshold: 0.5
+output_dir: outputs/baseline

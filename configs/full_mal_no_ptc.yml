@@ -1,0 +1,4 @@
+_base_: full.yml
+criterion:
+  use_ptc: false
+output_dir: outputs/full_mal_no_ptc
